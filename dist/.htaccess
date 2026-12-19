@@ -1,16 +1,4 @@
 DirectoryIndex index.html
-Options -Indexes
-
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-
-  # Serve existing files directly
-  RewriteCond %{REQUEST_FILENAME} -f
-  RewriteRule ^ - [L]
-
-  # Fallback directory and SPA routes to index.html
-  RewriteRule ^ index.html [L]
-</IfModule>
 
 <IfModule mod_headers.c>
   # Do not cache index.html so new deployments load immediately
