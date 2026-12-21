@@ -1,11 +1,10 @@
 export const PROFILE = {
   name: 'Saeful Azhar',
-  handle: '@saefulazhar',
   role: 'Full-Stack Web Developer',
   location: 'Indonesia',
   availability: 'Terbuka untuk kolaborasi & project baru',
-  headline: 'Membangun sistem web fungsional, terstruktur, dan nyaman digunakan.',
-  bio: 'Berpengalaman mengembangkan aplikasi web full-stack menggunakan Laravel, React, dan Tailwind CSS—mulai dari sistem kontrol produksi & dokumen manufaktur hingga aplikasi manajemen keuangan pribadi.',
+  headline: 'Halo, saya Saeful Azhar.',
+  bio: 'Full-Stack Web Developer yang fokus membangun aplikasi web fungsional dengan Laravel, React, dan Tailwind CSS.',
   email: 'saefulazhar251203@gmail.com',
   socials: [
     { label: 'GitHub', href: 'https://github.com/saefulazhar' },
@@ -94,5 +93,26 @@ export const SKILL_GROUPS = [
   {
     title: 'Tools & Integrasi',
     items: ['DataTables & Excel Export/Import', 'QR Code Generation', 'Git & cPanel Deployment', 'Component Architecture'],
+  },
+]
+
+export const EXPERIENCE = [
+  {
+    id: 'internship',
+    role: 'Full-Stack Developer Intern',
+    organization: 'Magang Industri (Promise Systems)',
+    period: 'Sept – Des 2026',
+  },
+  {
+    id: 'freelance',
+    role: 'Web Developer',
+    organization: 'Project Mandiri & Eksplorasi',
+    period: '2025 – 2026',
+  },
+  {
+    id: 'education',
+    role: 'Mahasiswa Informatika / Sistem Informasi',
+    organization: 'Perguruan Tinggi / Organisasi Kampus',
+    period: '2022 – Sekarang',
   },
 ]
