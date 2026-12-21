@@ -25,7 +25,7 @@ export const PROJECTS = [
     badgeColor:
       'bg-indigo-500/10 text-indigo-600 border-indigo-500/20 dark:text-indigo-400 dark:border-indigo-400/20',
     summary:
-      'Sistem New Product Control (NPC) untuk memantau siklus komponen manufaktur baru—mulai dari PO/Event, routing proses produksi, checksheet mutu, ECN, hingga pengiriman.',
+      'Sistem New Project Control (NPC) untuk memantau siklus komponen manufaktur baru—mulai dari PO/Event, routing proses produksi, checksheet mutu, ECN, hingga pengiriman.',
     description:
       'Promise NPC mendigitalisasi pemantauan alur produksi komponen baru di lingkungan manufaktur. Sistem ini mengelola master data proses & checkpoint, pelacakan status part lintas divisi (Setup, Production, QC, MGM, Stock), cetak label QR, ECN & revisi, serta approval checksheet terintegrasi Central SSO.',
     highlights: [
