@@ -6,11 +6,10 @@ export const PROFILE = {
   availability: 'Terbuka untuk kolaborasi & project baru',
   headline: 'Membangun sistem web fungsional, terstruktur, dan nyaman digunakan.',
   bio: 'Berpengalaman mengembangkan aplikasi web full-stack menggunakan Laravel, React, dan Tailwind CSS—mulai dari sistem kontrol produksi & dokumen manufaktur hingga aplikasi manajemen keuangan pribadi.',
-  email: 'hello@example.com',
+  email: 'saefulazhar251203@gmail.com',
   socials: [
     { label: 'GitHub', href: 'https://github.com/saefulazhar' },
-    { label: 'LinkedIn', href: 'https://linkedin.com' },
-    { label: 'X / Twitter', href: 'https://x.com' },
+    { label: 'LinkedIn', href: 'www.linkedin.com/in/saeful-azhar-802174278' },
   ],
 }
 
