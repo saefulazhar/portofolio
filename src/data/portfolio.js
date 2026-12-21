@@ -9,7 +9,7 @@ export const PROFILE = {
   email: 'saefulazhar251203@gmail.com',
   socials: [
     { label: 'GitHub', href: 'https://github.com/saefulazhar' },
-    { label: 'LinkedIn', href: 'www.linkedin.com/in/saeful-azhar-802174278' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/saeful-azhar-802174278' },
   ],
 }
 
