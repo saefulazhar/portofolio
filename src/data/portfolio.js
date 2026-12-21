@@ -1,14 +1,14 @@
 export const PROFILE = {
-  name: 'Nama Kamu',
-  handle: '@namakamu',
-  role: 'Creative Developer & Builder',
+  name: 'Saeful Azhar',
+  handle: '@saefulazhar',
+  role: 'Full-Stack Web Developer',
   location: 'Indonesia',
   availability: 'Terbuka untuk kolaborasi & project baru',
-  headline: 'Membangun produk web yang rapi, interaktif, dan menyenangkan digunakan.',
-  bio: 'Fokus pada antarmuka minimalis dengan detail interaksi yang terasa hidup—mulai dari aplikasi web modern hingga eksperimen visual dan sistem interaktif.',
+  headline: 'Membangun sistem web fungsional, terstruktur, dan nyaman digunakan.',
+  bio: 'Berpengalaman mengembangkan aplikasi web full-stack menggunakan Laravel, React, dan Tailwind CSS—mulai dari sistem kontrol produksi & dokumen manufaktur hingga aplikasi manajemen keuangan pribadi.',
   email: 'hello@example.com',
   socials: [
-    { label: 'GitHub', href: 'https://github.com' },
+    { label: 'GitHub', href: 'https://github.com/saefulazhar' },
     { label: 'LinkedIn', href: 'https://linkedin.com' },
     { label: 'X / Twitter', href: 'https://x.com' },
   ],
@@ -16,68 +16,68 @@ export const PROFILE = {
 
 export const PROJECTS = [
   {
-    id: 'mgrfa',
-    title: 'MGRFA',
-    category: 'Web Application',
+    id: 'promise-npc',
+    title: 'Promise NPC',
+    category: 'Manufacturing System',
     year: '2026',
     featured: true,
     accent: 'from-indigo-500/15 via-violet-500/10 to-transparent',
     badgeColor:
       'bg-indigo-500/10 text-indigo-600 border-indigo-500/20 dark:text-indigo-400 dark:border-indigo-400/20',
     summary:
-      'Platform web modern dengan arsitektur modular, navigasi cepat, dan pengalaman pengguna yang terstruktur.',
+      'Sistem New Product Control (NPC) untuk memantau siklus komponen manufaktur baru—mulai dari PO/Event, routing proses produksi, checksheet mutu, ECN, hingga pengiriman.',
     description:
-      'MGRFA dirancang untuk menyederhanakan alur kerja kompleks menjadi antarmuka yang bersih dan responsif. Dilengkapi manajemen state yang efisien serta komponen UI yang konsisten di mode terang maupun gelap.',
+      'Promise NPC mendigitalisasi pemantauan alur produksi komponen baru di lingkungan manufaktur. Sistem ini mengelola master data proses & checkpoint, pelacakan status part lintas divisi (Setup, Production, QC, MGM, Stock), cetak label QR, ECN & revisi, serta approval checksheet terintegrasi Central SSO.',
     highlights: [
-      'Arsitektur komponen modular & mudah dikembangkan',
-      'Transisi antarmuka responsif dan ringan',
-      'Fokus pada keterbacaan data dan efisiensi alur kerja',
+      'Production Tracking lintas tahap (Setup, Production hold/resume/rollback, QC, MGM, Stock & Delivery)',
+      'Quality Checksheet dinamis, QR label printing, ECN & manajemen revisi part',
+      'Dashboard KPI, import/export Excel massal, RBAC berbasis menu, dan audit log aktivitas',
     ],
-    tags: ['React', 'Tailwind CSS', 'Vite'],
+    tags: ['Laravel 12', 'Tailwind CSS', 'DataTables', 'QR Code', 'Excel'],
     liveUrl: '#',
     repoUrl: '#',
   },
   {
     id: 'promise-drawing',
     title: 'Promise Drawing',
-    category: 'Interactive Canvas',
+    category: 'Document Control',
     year: '2026',
     featured: false,
     accent: 'from-emerald-500/15 via-teal-500/10 to-transparent',
     badgeColor:
       'bg-emerald-500/10 text-emerald-600 border-emerald-500/20 dark:text-emerald-400 dark:border-emerald-400/20',
     summary:
-      'Eksperimen menggambar interaktif berbasis browser dengan kontrol kuas halus dan alur asinkron yang responsif.',
+      'Sistem manajemen dokumen & drawing teknik manufaktur dengan kontrol revisi pelanggan, alur approval, stamp format, dan monitoring kapasitas file.',
     description:
-      'Promise Drawing menggabungkan kreativitas visual di atas kanvas digital dengan eksekusi terstruktur. Pengguna dapat membuat sketsa, mengatur warna, dan melihat proses rendering secara real-time.',
+      'Promise Drawing mengelola distribusi dan pengendalian gambar teknik (engineering drawing) antar departemen maupun pelanggan. Dilengkapi dashboard monitoring upload/download & storage server, manajemen paket export, file sharing, tanda terima (receipt), serta otentikasi terpusat melalui Central SSO.',
     highlights: [
-      'Kanvas interaktif dengan respons input yang halus',
-      'Alur state asinkron untuk undo/redo & ekspor hasil',
-      'Antarmuka minimalis agar fokus tetap pada kanvas',
+      'Dashboard monitoring real-time untuk total file, upload/download, user aktif, dan storage server',
+      'Upload, preview, share, receipt, dan export drawing dengan label revisi customer & stamp format',
+      'Alur approval dokumen, activity log, dan kontrol akses menu berbasis role (RBAC)',
     ],
-    tags: ['JavaScript', 'Canvas API', 'UI/UX'],
+    tags: ['Laravel 12', 'Tailwind CSS', 'REST API', 'SSO', 'Excel'],
     liveUrl: '#',
     repoUrl: '#',
   },
   {
-    id: 'promise-npc',
-    title: 'Promise NPC',
-    category: 'Interactive System',
+    id: 'mgrfa',
+    title: 'MGRFA',
+    category: 'Personal Finance',
     year: '2026',
     featured: false,
     accent: 'from-amber-500/15 via-orange-500/10 to-transparent',
     badgeColor:
       'bg-amber-500/10 text-amber-600 border-amber-500/20 dark:text-amber-400 dark:border-amber-400/20',
     summary:
-      'Sistem simulasi perilaku dan dialog NPC berbasis state & promise yang dinamis dan mudah dikustomisasi.',
+      'Aplikasi manajemen keuangan pribadi & audit kesehatan finansial dengan fitur akun, anggaran, target tabungan, transaksi, dan diagnostik dana darurat.',
     description:
-      'Promise NPC memodelkan interaksi karakter non-pemain dengan alur percakapan bercabang, jeda dramatis asinkron, dan pemicu event yang terasa natural di dalam skenario interaktif.',
+      'MGRFA membantu pengguna mengelola arus kas harian sekaligus membangun kesadaran finansial secara terukur. Selain pencatatan akun, kategori, transaksi, budget, dan goals, aplikasi ini memiliki modul Kesehatan Finansial (Financial Checkup) berupa kuis diagnostik mandiri, perhitungan runway dana darurat, dan deteksi otomatis pos tabungan darurat.',
     highlights: [
-      'Dialog bercabang dengan kontrol timing asinkron',
-      'Struktur data skenario yang bersih dan mudah diperluas',
-      'Visualisasi status interaksi karakter secara langsung',
+      'Manajemen lengkap Accounts, Categories, Transactions, Budget, dan Financial Goals',
+      'Modul Financial Checkup & Audit Mandiri (kuis diagnostik, runway dana darurat, dan rasio cicilan)',
+      'Smart suggestion untuk menghubungkan pos tabungan yang terdeteksi sebagai Dana Darurat',
     ],
-    tags: ['Async Logic', 'State Machine', 'React'],
+    tags: ['Laravel 12', 'Tailwind CSS 4', 'Blade', 'Vite'],
     liveUrl: '#',
     repoUrl: '#',
   },
@@ -85,15 +85,15 @@ export const PROJECTS = [
 
 export const SKILL_GROUPS = [
   {
+    title: 'Backend & Systems',
+    items: ['Laravel 12 (PHP 8+)', 'REST API & Auth / SSO', 'MySQL & PostgreSQL', 'RBAC & Audit Logging'],
+  },
+  {
     title: 'Frontend & UI',
-    items: ['React', 'Tailwind CSS', 'JavaScript (ES6+)', 'HTML5 & CSS3', 'Responsive Design'],
+    items: ['React & Vite', 'Tailwind CSS', 'Blade Templating', 'JavaScript (ES6+)'],
   },
   {
-    title: 'Interaksi & Eksperimen',
-    items: ['Canvas API', 'Micro-interactions', 'Dark/Light Theming', 'Async State Flows'],
-  },
-  {
-    title: 'Tools & Workflow',
-    items: ['Vite', 'Git & GitHub', 'Component Architecture', 'Performance Tuning'],
+    title: 'Tools & Integrasi',
+    items: ['DataTables & Excel Export/Import', 'QR Code Generation', 'Git & cPanel Deployment', 'Component Architecture'],
   },
 ]
